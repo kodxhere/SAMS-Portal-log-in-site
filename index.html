@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SAMS Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="firebase-config.example.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- top-left logo -->
+  <div class="logo-wrap">
+    <img id="act-logo" src="c:\Users\Admin\Downloads\Screenshot_2025-08-05_051716-removebg-preview.png" alt="ACT logo" />
+  </div>
+
+  <!-- teal dot left -->
+  <div class="teal-dot"></div>
+
+  <!-- center login/signup card -->
+  <main class="center">
+    <div class="card">
+      <h1 class="brand-title">SAMS</h1>
+      <h2 class="brand-sub">PORTAL</h2>
+
+      <div id="auth-forms">
+        <!-- SIGN IN -->
+        <form id="login-form" class="form" autocomplete="off">
+          <div class="input-row">
+            <label class="icon">👤</label>
+            <input id="login-email" type="email" placeholder="Student ID (email)" required />
+          </div>
+          <div class="input-row">
+            <label class="icon">🔒</label>
+            <input id="login-password" type="password" placeholder="Password" required />
+          </div>
+          <div class="help-row">
+            <a href="#" id="forgot-password">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn">Login</button>
+          <p class="small">Don't have SAMS Portal yet? <a href="#" id="show-signup">Click here</a></p>
+        </form>
+
+        <!-- SIGN UP -->
+        <form id="signup-form" class="form hidden" autocomplete="off">
+          <div class="input-row">
+            <label class="icon">👤</label>
+            <input id="signup-name" type="text" placeholder="Full name" required />
+          </div>
+          <div class="input-row">
+            <label class="icon">📧</label>
+            <input id="signup-email" type="email" placeholder="Email (student ID)" required />
+          </div>
+          <div class="input-row">
+            <label class="icon">🔒</label>
+            <input id="signup-password" type="password" placeholder="Password (6+ chars)" required minlength="6" />
+          </div>
+          <button type="submit" class="btn">Create account</button>
+          <p class="small">Already have an account? <a href="#" id="show-login">Sign in</a></p>
+        </form>
+      </div>
+
+      <div id="status" class="status hidden"></div>
+      <div id="signed-in-ui" class="hidden">
+        <p id="welcome-msg"></p>
+        <button id="sign-out" class="btn">Sign out</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
